@@ -1,4 +1,4 @@
-FROM google/cloud-sdk:595.0.0-alpine
+FROM google/cloud-sdk:596.0.1-alpine
 
 COPY entrypoint.sh /
 
